@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Phones — Real Phones Uganda | Buy Original Smartphones</title>
+    <meta name="description"
+        content="Browse our full collection of original smartphones. iPhones, Samsung, Tecno, Infinix and accessories at the best prices in Uganda.">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="images/logo.png" alt="Real Phones Logo" class="logo-img">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link active">Phones</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="https://wa.me/256703611288?text=Hi%20Real%20Phones!" class="btn btn-primary btn-sm nav-cta"
+                    target="_blank">
+                    <i class="fab fa-whatsapp"></i> Order Now
+                </a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>All Phones & Accessories</h1>
+            <p>Find your perfect smartphone at the best price</p>
+        </div>
+    </section>
+
+    <!-- Search & Filters -->
+    <div class="search-filters" id="searchFilters">
+        <div class="container">
+            <div class="search-bar">
+                <input type="text" id="productsSearch" class="search-input"
+                    placeholder="Search phones by name, brand, or specs...">
+                <button class="search-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="filter-chips" id="brandFilters">
+                <button class="filter-chip active" data-brand="all">All</button>
+                <button class="filter-chip" data-brand="iphone"><i class="fab fa-apple"></i> iPhones</button>
+                <button class="filter-chip" data-brand="samsung">Samsung</button>
+                <button class="filter-chip" data-brand="tecno">Tecno</button>
+                <button class="filter-chip" data-brand="infinix">Infinix</button>
+                <button class="filter-chip" data-brand="accessories"><i class="fas fa-headphones"></i>
+                    Accessories</button>
+            </div>
+            <div class="filter-section">
+                <div class="filter-row">
+                    <select class="filter-select" id="priceFilter">
+                        <option value="">All Prices</option>
+                        <option value="0-500000">Under UGX 500,000</option>
+                        <option value="500000-1000000">UGX 500K - 1M</option>
+                        <option value="1000000-2000000">UGX 1M - 2M</option>
+                        <option value="2000000-4000000">UGX 2M - 4M</option>
+                        <option value="4000000-">Above UGX 4M</option>
+                    </select>
+                    <select class="filter-select" id="storageFilter">
+                        <option value="all">All Storage</option>
+                        <option value="64">64GB</option>
+                        <option value="128">128GB</option>
+                        <option value="256">256GB</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Products Listing -->
+    <section class="products-listing">
+        <div class="container">
+            <p class="products-count" id="productsCount">Loading...</p>
+            <div class="products-grid" id="productsListingGrid">
+                <!-- Products populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Real Phones Logo" class="footer-logo">
+                    <p>Your trusted source for original smartphones in Uganda.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/256703611288" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">All Phones</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <a href="products.html?brand=iphone">iPhones</a>
+                    <a href="products.html?brand=samsung">Samsung</a>
+                    <a href="products.html?brand=tecno">Tecno</a>
+                    <a href="products.html?brand=infinix">Infinix</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Luwero Town, Uganda</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+256703611288">+256 703 611 288</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <a href="https://wa.me/256703611288">WhatsApp Us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="footerYear"></span> Real Phones Uganda. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp -->
+    <a href="https://wa.me/256703611288?text=Hi%20Real%20Phones!" class="whatsapp-sticky" id="whatsappSticky"
+        target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+
+    <!-- Mobile Bottom Nav -->
+    <nav class="mobile-bottom-nav" id="mobileBottomNav">
+        <a href="index.html" class="bottom-nav-item">
+            <i class="fas fa-home"></i><span>Home</span>
+        </a>
+        <a href="products.html" class="bottom-nav-item active">
+            <i class="fas fa-th-large"></i><span>Phones</span>
+        </a>
+        <a href="https://wa.me/256703611288" class="bottom-nav-item whatsapp-nav" target="_blank">
+            <i class="fab fa-whatsapp"></i><span>WhatsApp</span>
+        </a>
+        <a href="contact.html" class="bottom-nav-item">
+            <i class="fas fa-map-marker-alt"></i><span>Location</span>
+        </a>
+        <a href="tel:+256703611288" class="bottom-nav-item">
+            <i class="fas fa-phone"></i><span>Call</span>
+        </a>
+    </nav>
+
+    <script src="js/products-data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
